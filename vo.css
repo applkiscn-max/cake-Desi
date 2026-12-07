@@ -70,30 +70,20 @@ nav ul li a {
     transform:rotate(360deg)
 
 }
-#didi{
-    padding-top: 10px;
-    padding-bottom: 10px;
-}
-#hoo{
-    padding-top: 10px;
-    padding-bottom: 10px;
-}
-#footer{
-    padding-top: 10px;
-    padding-bottom: 10px
-}
+
 
         
-    
-
-    
-  
-    
 
 
 
-@media only screen and(max-width: 770px){
+@media only screen and(max-width: 768px){
   #header{
+      margin-bottom: 0 !important;
+      padding-bottom: 10px !important;
+  }
+    #about-us{
+        margin-top: 0 !important;
+        padding-top: 10px !important;
+  }
     
-  }
-  }
+
