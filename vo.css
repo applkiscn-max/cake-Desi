@@ -38,7 +38,7 @@ nav ul li a {
     cursor: pointer;
 }
 #about-us{
-    padding: 100px 0;
+    padding: 10px 0;
 } 
 .footer-left{
     flex-basis: 50%;
@@ -70,10 +70,22 @@ nav ul li a {
     transform:rotate(360deg)
 
 }
-.section {
-    margin-block: 0 !important;
-    padding-block: 10px !important;
-} 
+#didi{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#hoo{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#footer{
+    padding-top: 10px;
+    padding-bottom: 10px
+}
+
+        
+    
+
     
   
     
