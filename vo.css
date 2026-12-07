@@ -70,10 +70,10 @@ nav ul li a {
     transform:rotate(360deg)
 
 }
-#header {
-    height:auto;
-    min-height:0;
-    padding-bottom: 15px;
+.section {
+    margin-block: 0 !important;
+    padding-block: 10px !important;
+} 
     
   
     
