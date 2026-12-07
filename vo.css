@@ -81,9 +81,17 @@ nav ul li a {
       margin-bottom: 0 !important;
       padding-bottom: 10px !important;
   }
-    #about-us{
-        margin-top: 0 !important;
-        padding-top: 10px !important;
+    #header img{
+        display: block !important;
+        margin: 0 !important;  
   }
+#about-us {
+    margin-top: 0 !important;
+    padding-top: 10px !important;
+}
+  #about-us img{
+      display: 0 !important;
+}
+      
     
 
