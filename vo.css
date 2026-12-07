@@ -70,7 +70,10 @@ nav ul li a {
     transform:rotate(360deg)
 
 }
-
+img{ margin:0!important; }            
+    
+  
+    
 
 
 
@@ -78,4 +81,4 @@ nav ul li a {
   #header{
     
   }
-}
+  }
